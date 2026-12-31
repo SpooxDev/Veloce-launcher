@@ -1,125 +1,122 @@
-<p align="center">
-  <img src="assets/banner.png" alt="Veloce Launcher" width="100%" />
-</p>
+# Veloce Launcher
 
-<p align="center">
-  <a href="https://veloce.edgeone.dev"><img src="https://img.shields.io/badge/сайт-veloce.edgeone.dev-8B5CF6?style=flat-square" alt="Сайт" /></a>
-  <a href="https://t.me/Spooxydev"><img src="https://img.shields.io/badge/telegram-@Spooxydev-2AABEE?style=flat-square&logo=telegram&logoColor=white" alt="Telegram" /></a>
-  <img src="https://img.shields.io/badge/platform-Windows%20%7C%20Linux%20%7C%20macOS-3b3b4f?style=flat-square" alt="Платформы" />
-  <img src="https://img.shields.io/badge/Minecraft-1.8.9%2B-62B47A?style=flat-square" alt="Minecraft" />
-</p>
+Лаунчер Minecraft для Windows, Linux и macOS. Один клиент для запуска игры, сборок, модов, скинов и проверки проблем.
 
-<p align="center">
-  Лаунчер Minecraft для обычной игры: сборки, моды, скины, проверка проблем и запуск в одном окне.
-</p>
+**Сайт:** https://veloce.edgeone.dev  
+**Telegram:** https://t.me/Spooxydev
 
----
+## Что внутри
 
-## Скриншоты
-
-<table>
-  <tr>
-    <td><img src="site/img/screen-main.jpg" alt="Главный экран" width="100%" /></td>
-    <td><img src="site/img/screen-skins.jpg" alt="Скины" width="100%" /></td>
-  </tr>
-  <tr>
-    <td align="center">Главный экран</td>
-    <td align="center">Скины и 3D-модель</td>
-  </tr>
-  <tr>
-    <td><img src="site/img/screen-check.jpg" alt="Проверка" width="100%" /></td>
-    <td><img src="site/img/screen-builds.jpg" alt="Сборки" width="100%" /></td>
-  </tr>
-  <tr>
-    <td align="center">Проверка и автофикс</td>
-    <td align="center">Сборки</td>
-  </tr>
-</table>
+| | |
+|---|---|
+| **Запуск** | Minecraft 1.8.9+ · Vanilla / Fabric / Forge / Quilt · автоустановка версии и загрузчика · подбор Java |
+| **Сборки** | Отдельные профили под разные версии и моды · свои настройки памяти, загрузчика и описания |
+| **Моды** | Поиск и установка из Modrinth · фильтр по версии и загрузчику · зависимости · включение/отключение/удаление |
+| **Скины** | 3D-просмотр в лаунчере · свой PNG (64×64 / 64×32) или скин по нику · анимации и ракурс · CustomSkinLoader для игры |
+| **Проверка** | Диагностика сборки, Java, модов и скина · понятная причина проблемы · автофикс безопасных ошибок |
+| **Сеть** | Veloce LAN — игра по комнате/коду без сторонних VPN |
+| **Интерфейс** | Тёмная тема, акценты, аккуратные вкладки, 3D-модель на главном экране |
 
 ## Возможности
 
-**Запуск и версии**
-- Minecraft 1.8.9+.
+### Запуск Minecraft
+- Версии Minecraft 1.8.9+.
 - Загрузчики: Vanilla, Fabric, Forge, Quilt.
-- Автоустановка версии и загрузчика, подбор Java.
+- Автоматическая установка версии и нужного загрузчика.
+- Подбор Java и понятный статус запуска.
 
-**Сборки**
-- Отдельные профили под разные версии и моды.
-- Свои настройки памяти, загрузчика и описания.
+### Сборки
+- Можно держать несколько сборок под разные задачи.
+- Для каждой сборки настраиваются версия, загрузчик, память и описание.
+- Быстрое переключение активной сборки.
 
-**Моды**
-- Поиск и установка модов из Modrinth прямо в лаунчере.
-- Установка зависимостей.
-- Включение, отключение и удаление установленных модов.
+### Моды (Modrinth)
+- Поиск модов прямо в лаунчере.
+- Установка в один клик.
+- Проверка и установка зависимостей.
+- Управление установленными модами: включить, отключить, удалить.
 
-**Скины**
-- 3D-просмотр скина на главной вкладке.
-- Свой PNG-скин (64×64 / 64×32) или скин по нику игрока.
-- Анимации модели и управление ракурсом.
-- Установка CustomSkinLoader для отображения скина в игре (Fabric/Forge/Quilt).
+### Скины
+- 3D-модель скина на главной вкладке и на вкладке «Скины».
+- Можно загрузить свой PNG-скин (64×64 или 64×32).
+- Можно найти скин по нику игрока.
+- Анимации модели: Veloce Sprint, Stride, Groove, Guard, а также бег, ходьба, полёт, покой.
+- Управление ракурсом и вращением.
+- Для отображения скина в игре лаунчер помогает установить CustomSkinLoader (Fabric/Forge/Quilt).
 
-**Проверка**
-- Проверка сборок, Java, модов и настроек скина.
-- Понятное описание проблемы и способа исправления.
-- Автофикс безопасных проблем.
+### Проверка и автофикс
+- Проверяет сборку, Java, моды и настройки скина.
+- Показывает, что именно не так и как это исправить.
+- Может автоматически исправить безопасные проблемы.
 
-**Ещё**
-- Veloce LAN — игра по сети по коду комнаты.
-- Темы и настройки интерфейса.
-- Аккаунты/ники для запуска.
+### Veloce LAN
+- Создание комнаты и подключение по коду.
+- Подходит для игры по сети без отдельных VPN-сервисов.
 
 ## Скачать
 
-| Платформа | Файл |
-|---|---|
-| Windows | `Veloce-Windows.zip` (EXE + установщик) |
-| Linux | `Veloce-Linux.zip` (`run.sh`) |
-| macOS | `Veloce-macOS.zip` (`run.command`) |
-| Исходники | `Veloce-Source-GitHub.zip` |
+| Платформа | Файл | Как запустить |
+|---|---|---|
+| Windows | открыть `Veloce Launcher.exe` |
+| Linux | `Veloce-Linux.zip` | `chmod +x run.sh && ./run.sh` |
+| macOS | `Veloce-macOS.zip` | Запустить `run.command` |
+| Исходники | `Veloce-Source-GitHub.zip` | Код проекта + файлы запуска |
 
-## Запуск
+## Установка и запуск
 
 ### Windows
-Распакуйте архив и запустите `Veloce Launcher.exe`.
+1. Скачайте `Veloce-Windows.zip`.
+2. Распакуйте архив.
+3. Запустите `Veloce Launcher.exe` (или `VeloceLauncherSetup.exe` для установки).
+
+Требования: Windows 10/11, WebView2.
 
 ### Linux
+1. Установите Python 3.11+.
+2. Распакуйте `Veloce-Linux.zip`.
+3. Выполните:
 ```bash
 chmod +x run.sh
 ./run.sh
 ```
+Если нужно, установите WebKitGTK (например: `sudo apt install python3-gi gir1.2-webkit2-4.1`).
 
 ### macOS
-```bash
-chmod +x run.command
-./run.command
-```
+1. Установите Python 3.11+.
+2. Распакуйте `Veloce-macOS.zip`.
+3. Запустите `run.command`.
 
-Для Linux/macOS нужен Python 3.11+. На Linux может понадобиться WebKitGTK.
+## Сборка из исходников
 
-## Сборка
-
+Зависимости:
 ```bash
 python -m pip install --upgrade pywebview minecraft-launcher-lib pyinstaller pillow requests paho-mqtt
 ```
 
+Сборка:
 - Windows: `build.bat`
 - Linux: `./build_linux.sh`
 - macOS: `./build_macos.sh`
 
-GitHub Actions: `.github/workflows/build.yml`
+GitHub Actions: `.github/workflows/build.yml` (сборка под Windows/Linux/macOS на CI).
 
 ## Структура проекта
 
 ```text
-main.py          точка входа
+main.py          точка входа / API
 veloce/          логика лаунчера
 web/             интерфейс
-assets/          иконки, баннер, фоны
-site/            сайт
+assets/          иконки и ресурсы
 tools/           вспомогательные скрипты
 ```
 
+## Важно
+
+- Для кастомного скина в игре нужна сборка Fabric/Forge/Quilt.
+- Файлы скинов хранятся локально.
+- Для Linux/macOS в релизе есть пакеты запуска из исходников; нативный бинарник собирается на целевой ОС или через GitHub Actions.
+
 ## Контакты
 
-- Сайт: [veloce.edgeone.dev](https://veloce.edgeone.dev)
-- Telegram: [@Spooxydev](https://t.me/Spooxydev)
+- Сайт: https://veloce.edgeone.dev
+- Telegram: https://t.me/Spooxydev
